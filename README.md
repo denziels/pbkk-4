@@ -40,7 +40,7 @@ Latihan ini berfokus pada pengembangan aplikasi desktop **Student Registration A
 
 #### 1. Inisialisasi Proyek & Struktur Direktori
 Membuat kerangka proyek aplikasi desktop .NET 8 melalui terminal dengan struktur berkas utama sebagai berikut:
-```text
+```
 StudentRegistrationApp/
 ├── App.axaml / App.xaml
 ├── App.axaml.cs / App.xaml.cs
@@ -48,6 +48,7 @@ StudentRegistrationApp/
 ├── MainWindow.axaml.cs / MainWindow.xaml.cs
 ├── StudentRegistrationApp.csproj
 └── README.md
+```
 
 ### 2. Perancangan Antarmuka Pengguna (XAML)
 
