@@ -7,31 +7,7 @@
 
 ---
 
-## Latihan 4: Student Management System (MVVM, Data Binding & SQLite)
-
-### Deskripsi Latihan
-Latihan ini berfokus pada pengembangan aplikasi desktop **Student Management System** menggunakan **.NET 8**, bahasa pemrograman **C#**, dan antarmuka berbasis **XAML** dengan menerapkan pola arsitektur **MVVM (Model-View-ViewModel)** serta **Data Binding**. Aplikasi dirancang untuk mengelola data mahasiswa secara terstruktur dengan memisahkan lapisan tampilan (`View`), logika aplikasi (`ViewModel`), representasi data (`Model`), dan akses basis data lokal (`Repository`).
-
-### Langkah-Langkah Pengerjaan
-
-#### 1. Inisialisasi Proyek & Dependensi
-Membuat proyek aplikasi desktop .NET 8 dengan pembagian folder sesuai lapisan arsitektur MVVM (`Models`, `ViewModels`, `Views`, dan `Data`) serta memasang paket koneksi basis data lokal (`Microsoft.Data.Sqlite`) dan komponen tabel (`Avalonia.Controls.DataGrid`).
-
-#### 2. Perancangan Antarmuka & Data Binding (`MainWindow.axaml` / `MainWindow.xaml`)
-Tata letak antarmuka disusun menggunakan `Grid` ke dalam empat bagian utama yang terhubung langsung ke `StudentViewModel` melalui mekanisme *Data Binding*:
-* **Header Aplikasi:** Menampilkan judul dan keterangan sistem di bagian atas jendela.
-* **Panel Input Mahasiswa:** Berisi kontrol `TextBox` (NIM, Nama, Email) dan `ComboBox` (Jurusan, Gender) yang terikat secara dua arah (*Two-Way Binding*) dengan properti `SelectedStudent`, dilengkapi tombol **Simpan** (`SaveCommand`) dan **Reset** (`ResetCommand`).
-* **Panel Informasi & Statistik:** Menampilkan ringkasan jumlah total mahasiswa, jumlah per jurusan (*Informatika* dan *Sistem Informasi*), serta jumlah berdasarkan jenis kelamin (*Laki-laki* dan *Perempuan*) yang diperbarui otomatis melalui `INotifyPropertyChanged`.
-* **Panel Pencarian & DataGrid:** Menyediakan kolom pencarian (`SearchText` dan `SearchCommand`) serta tabel `DataGrid` yang terikat pada `ObservableCollection<Student>` lengkap dengan tombol aksi **Edit** dan **Hapus** di setiap baris.
-
-#### 3. Implementasi Logika MVVM & Operasi CRUD (`StudentViewModel.cs` & `StudentRepository.cs`)
-* **Model (`Student.cs`):** Mendefinisikan struktur properti data mahasiswa (`Id`, `NIM`, `Nama`, `Jurusan`, `Gender`, `Email`).
-* **Repository (`StudentRepository.cs`):** Menangani inisialisasi tabel `Students`, pengisian data awal (*seeding*), serta eksekusi kueri SQL untuk operasi `GetAll`, `Insert`, `Update`, `Delete`, dan `Search`.
-* **ViewModel & Command (`StudentViewModel.cs` & `RelayCommand.cs`):** Mengelola perintah interaksi pengguna (`SaveCommand`, `EditRowCommand`, `DeleteCommand`, `SearchCommand`, `ResetCommand`) dan memicu pembaruan statistik setiap kali koleksi data berubah.
-
----
-
-## Latihan 3: Student Registration App (XAML & Operasi CRUD)
+## Latihan 4: Student Registration App (XAML & Operasi CRUD)
 
 ### Deskripsi Latihan
 Latihan ini berfokus pada pengembangan aplikasi desktop **Student Registration App** berbasis **.NET 8** menggunakan bahasa pemrograman **C#** dan antarmuka berbasis **XAML**. Aplikasi dirancang untuk mengelola pencatatan data registrasi mahasiswa secara interaktif dengan menerapkan operasi **CRUD** (*Create, Read, Update, Delete*) lengkap beserta validasi input dan konfirmasi penghapusan data.
